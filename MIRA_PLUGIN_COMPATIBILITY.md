@@ -1,6 +1,6 @@
 # Mira Ecosystem — Version Compatibility Tracker
 
-Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **19 plugin repositories now have both version-named build assets.**
+Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **20 plugin repositories now have both version-named build assets.**
 
 ## Rules for the compatibility rollout
 
@@ -34,7 +34,7 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **19 plugin reposi
 | [Mira-shop](https://github.com/FiveSOCE/Mira-shop) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-shop/releases/download/dev-1.18.2/MiraShop_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-shop/releases/download/compat-modern-1.21.11-26.2/MiraShop_1.21.11-26.2.jar) |
 | [Mira-Warps](https://github.com/FiveSOCE/Mira-Warps) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Warps/releases/download/dev-1.18.2/MiraWarps_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Warps/releases/download/compat-modern-1.21.11-26.2/MiraWarps_1.21.11-26.2.jar) |
 | [Mira-Homes](https://github.com/FiveSOCE/Mira-Homes) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Homes/releases/download/dev-1.18.2/MiraHomes_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Homes/releases/download/compat-modern-1.21.11-26.2/MiraHomes_1.21.11-26.2.jar) |
-| [Mira-Withdraw](https://github.com/FiveSOCE/Mira-Withdraw) | Not yet ported to 1.18.2 | — | — |
+| [Mira-Withdraw](https://github.com/FiveSOCE/Mira-Withdraw) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Withdraw/releases/download/dev-1.18.2/MiraWithdraw_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Withdraw/releases/download/compat-modern-1.21.11-26.2/MiraWithdraw_1.21.11-26.2.jar) |
 | [Mira-Pinata](https://github.com/FiveSOCE/Mira-Pinata) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Pinata/releases/download/dev-1.18.2/MiraPinata_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Pinata/releases/download/compat-modern-1.21.11-26.2/MiraPinata_1.21.11-26.2.jar) |
 | [Mira-Factions](https://github.com/FiveSOCE/Mira-Factions) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Factions/releases/download/dev-1.18.2/MiraFactions_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Factions/releases/download/compat-modern-1.21.11-26.2/MiraFactions_1.21.11-26.2.jar) |
 | [Mira-Bounties](https://github.com/FiveSOCE/Mira-Bounties) | Not yet ported to 1.18.2 | — | — |
@@ -70,7 +70,7 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **19 plugin reposi
 
 ## Dependency-first conversion priority
 
-1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTags, MiraTab, MiraCombat, MiraFly, MiraRedeem, MiraWarps and MiraHomes.
+1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTags, MiraTab, MiraCombat, MiraFly, MiraRedeem, MiraWarps, MiraHomes and MiraWithdraw.
 2. **Next:** MiraWarps and MiraHomes, followed by other foundational gameplay plugins, followed by economy, events, utilities, staff and world modules.
 3. Complete remaining versioned build assets, README documentation and permission/command audits for every plugin.
 4. Finish and standardize MiraFP and MiraCoinflip, then validate MiraResourcepack assets separately.
