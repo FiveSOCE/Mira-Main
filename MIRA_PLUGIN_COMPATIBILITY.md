@@ -1,6 +1,6 @@
 # Mira Ecosystem — Version Compatibility Tracker
 
-Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **15 plugin repositories now have both version-named build assets.**
+Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **16 plugin repositories now have both version-named build assets.**
 
 ## Rules for the compatibility rollout
 
@@ -28,7 +28,7 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **15 plugin reposi
 | [Mira-Items](https://github.com/FiveSOCE/Mira-Items) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Items/releases/download/dev-1.18.2/MiraItems_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Items/releases/download/compat-modern-1.21.11-26.2/MiraItems_1.21.11-26.2.jar) |
 | [Mira-Kits](https://github.com/FiveSOCE/Mira-Kits) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Kits/releases/download/dev-1.18.2/MiraKits_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Kits/releases/download/compat-modern-1.21.11-26.2/MiraKits_1.21.11-26.2.jar) |
 | [Mira-Redeem](https://github.com/FiveSOCE/Mira-Redeem) | Not yet ported to 1.18.2 | — | — |
-| [Mira-Fly](https://github.com/FiveSOCE/Mira-Fly) | Not yet ported to 1.18.2 | — | — |
+| [Mira-Fly](https://github.com/FiveSOCE/Mira-Fly) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Fly/releases/download/dev-1.18.2/MiraFly_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Fly/releases/download/compat-modern-1.21.11-26.2/MiraFly_1.21.11-26.2.jar) |
 | [Mira-AuctionHouse](https://github.com/FiveSOCE/Mira-AuctionHouse) | Not yet ported to 1.18.2 | — | — |
 | [Mira-NPC](https://github.com/FiveSOCE/Mira-NPC) | Not yet ported to 1.18.2 | — | — |
 | [Mira-shop](https://github.com/FiveSOCE/Mira-shop) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-shop/releases/download/dev-1.18.2/MiraShop_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-shop/releases/download/compat-modern-1.21.11-26.2/MiraShop_1.21.11-26.2.jar) |
@@ -70,8 +70,8 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **15 plugin reposi
 
 ## Dependency-first conversion priority
 
-1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTags, MiraTab and MiraCombat.
-2. **Next:** other foundational gameplay plugins, followed by economy, events, utilities, staff and world modules.
+1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTags, MiraTab, MiraCombat and MiraFly.
+2. **Next:** MiraRedeem (currently building), then other foundational gameplay plugins, followed by economy, events, utilities, staff and world modules.
 3. Complete remaining versioned build assets, README documentation and permission/command audits for every plugin.
 4. Finish and standardize MiraFP and MiraCoinflip, then validate MiraResourcepack assets separately.
 5. Test real server 1.18.2 and 26.2 behavior, plus intermediate 1.19–1.21.10 versions before claiming full continuous support.
