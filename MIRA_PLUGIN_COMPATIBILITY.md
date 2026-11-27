@@ -1,6 +1,6 @@
 # Mira Ecosystem — Version Compatibility Tracker
 
-Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **14 plugin repositories now have both version-named build assets.**
+Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **15 plugin repositories now have both version-named build assets.**
 
 ## Rules for the compatibility rollout
 
@@ -22,7 +22,7 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **14 plugin reposi
 | [Mira-core](https://github.com/FiveSOCE/Mira-core) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-core/releases/download/dev-1.18.2/MiraCore_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-core/releases/download/compat-modern-1.21.11-26.2/MiraCore_1.21.11-26.2.jar) |
 | [Mira-Spawners](https://github.com/FiveSOCE/Mira-Spawners) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Spawners/releases/download/dev-1.18.2/MiraSpawners_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Spawners/releases/download/compat-modern-1.21.11-26.2/MiraSpawners_1.21.11-26.2.jar) |
 | [Mira-Crates](https://github.com/FiveSOCE/Mira-Crates) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Crates/releases/download/dev-1.18.2/MiraCrates_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Crates/releases/download/compat-modern-1.21.11-26.2/MiraCrates_1.21.11-26.2.jar) |
-| [Mira-Combat](https://github.com/FiveSOCE/Mira-Combat) | Not yet ported to 1.18.2 | — | — |
+| [Mira-Combat](https://github.com/FiveSOCE/Mira-Combat) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Combat/releases/download/dev-1.18.2/MiraCombat_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Combat/releases/download/compat-modern-1.21.11-26.2/MiraCombat_1.21.11-26.2.jar) |
 | [Mira-Tags](https://github.com/FiveSOCE/Mira-Tags) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Tags/releases/download/dev-1.18.2/MiraTags_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Tags/releases/download/compat-modern-1.21.11-26.2/MiraTags_1.21.11-26.2.jar) |
 | [Mira-Tab](https://github.com/FiveSOCE/Mira-Tab) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Tab/releases/download/dev-1.18.2/MiraTab_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Tab/releases/download/compat-modern-1.21.11-26.2/MiraTab_1.21.11-26.2.jar) |
 | [Mira-Items](https://github.com/FiveSOCE/Mira-Items) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Items/releases/download/dev-1.18.2/MiraItems_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Items/releases/download/compat-modern-1.21.11-26.2/MiraItems_1.21.11-26.2.jar) |
@@ -70,11 +70,13 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **14 plugin reposi
 
 ## Dependency-first conversion priority
 
-1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTags and MiraTab.
-2. **Next:** MiraCombat and other foundational gameplay plugins, followed by economy, events, utilities, staff and world modules.
+1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTags, MiraTab and MiraCombat.
+2. **Next:** other foundational gameplay plugins, followed by economy, events, utilities, staff and world modules.
 3. Complete remaining versioned build assets, README documentation and permission/command audits for every plugin.
 4. Finish and standardize MiraFP and MiraCoinflip, then validate MiraResourcepack assets separately.
 5. Test real server 1.18.2 and 26.2 behavior, plus intermediate 1.19–1.21.10 versions before claiming full continuous support.
+
+**MiraCombat 1.18.2 caveats:** legacy knockback uses a next-tick velocity update instead of modern `EntityKnockbackByEntityEvent`; blocking terrain structure generation is not yet implemented because `AsyncStructureSpawnEvent` is unavailable. These differences require runtime tests and a follow-up parity implementation.
 
 **Known legacy gaps:** MiraTab 1.18.2 does not currently replicate modern group-weight TAB ordering (requires careful scoreboard integration); MiraItems 1.18.2 substitutes BELL for GOAT_HORN and needs legacy CustomModelData resource-pack overrides. MiraCrates still requires MiraCore; MiraPinata's new variants do not.
 
