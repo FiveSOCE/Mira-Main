@@ -1,6 +1,6 @@
 # Mira Ecosystem — Version Compatibility Tracker
 
-Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite.
+Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite. **10 plugin repositories now have both version-named build assets.**
 
 ## Rules for the compatibility rollout
 
@@ -21,7 +21,7 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite.
 | [Mira-Enchants](https://github.com/FiveSOCE/Mira-Enchants) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Enchants/releases/download/dev-1.18.2/MiraEnchantments_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Enchants/releases/download/compat-modern-1.21.11-26.2/MiraEnchantments_1.21.11-26.2.jar) |
 | [Mira-core](https://github.com/FiveSOCE/Mira-core) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-core/releases/download/dev-1.18.2/MiraCore_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-core/releases/download/compat-modern-1.21.11-26.2/MiraCore_1.21.11-26.2.jar) |
 | [Mira-Spawners](https://github.com/FiveSOCE/Mira-Spawners) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Spawners/releases/download/dev-1.18.2/MiraSpawners_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Spawners/releases/download/compat-modern-1.21.11-26.2/MiraSpawners_1.21.11-26.2.jar) |
-| [Mira-Crates](https://github.com/FiveSOCE/Mira-Crates) | Legacy/modern compatibility branch exists; release builds pending | — | — |
+| [Mira-Crates](https://github.com/FiveSOCE/Mira-Crates) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Crates/releases/download/dev-1.18.2/MiraCrates_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Crates/releases/download/compat-modern-1.21.11-26.2/MiraCrates_1.21.11-26.2.jar) |
 | [Mira-Combat](https://github.com/FiveSOCE/Mira-Combat) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Tags](https://github.com/FiveSOCE/Mira-Tags) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Tab](https://github.com/FiveSOCE/Mira-Tab) | Not yet ported to 1.18.2 | — | — |
@@ -31,11 +31,11 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite.
 | [Mira-Fly](https://github.com/FiveSOCE/Mira-Fly) | Not yet ported to 1.18.2 | — | — |
 | [Mira-AuctionHouse](https://github.com/FiveSOCE/Mira-AuctionHouse) | Not yet ported to 1.18.2 | — | — |
 | [Mira-NPC](https://github.com/FiveSOCE/Mira-NPC) | Not yet ported to 1.18.2 | — | — |
-| [Mira-shop](https://github.com/FiveSOCE/Mira-shop) | Not yet ported to 1.18.2 | — | — |
+| [Mira-shop](https://github.com/FiveSOCE/Mira-shop) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-shop/releases/download/dev-1.18.2/MiraShop_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-shop/releases/download/compat-modern-1.21.11-26.2/MiraShop_1.21.11-26.2.jar) |
 | [Mira-Warps](https://github.com/FiveSOCE/Mira-Warps) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Homes](https://github.com/FiveSOCE/Mira-Homes) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Withdraw](https://github.com/FiveSOCE/Mira-Withdraw) | Not yet ported to 1.18.2 | — | — |
-| [Mira-Pinata](https://github.com/FiveSOCE/Mira-Pinata) | Legacy standalone CI artifact exists; release and runtime testing pending | — | — |
+| [Mira-Pinata](https://github.com/FiveSOCE/Mira-Pinata) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Pinata/releases/download/dev-1.18.2/MiraPinata_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Pinata/releases/download/compat-modern-1.21.11-26.2/MiraPinata_1.21.11-26.2.jar) |
 | [Mira-Factions](https://github.com/FiveSOCE/Mira-Factions) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Factions/releases/download/dev-1.18.2/MiraFactions_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Factions/releases/download/compat-modern-1.21.11-26.2/MiraFactions_1.21.11-26.2.jar) |
 | [Mira-Bounties](https://github.com/FiveSOCE/Mira-Bounties) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Events](https://github.com/FiveSOCE/Mira-Events) | Not yet ported to 1.18.2 | — | — |
@@ -50,7 +50,7 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite.
 | [Mira-Cosmetics](https://github.com/FiveSOCE/Mira-Cosmetics) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Backpacks](https://github.com/FiveSOCE/Mira-Backpacks) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Backpacks/releases/download/dev-1.18.2/MiraBackpacks_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Backpacks/releases/download/compat-modern-1.21.11-26.2/MiraBackpacks_1.21.11-26.2.jar) |
 | [Mira-Sellwands](https://github.com/FiveSOCE/Mira-Sellwands) | Not yet ported to 1.18.2 | — | — |
-| [Mira-Collectors](https://github.com/FiveSOCE/Mira-Collectors) | Not yet ported to 1.18.2 | — | — |
+| [Mira-Collectors](https://github.com/FiveSOCE/Mira-Collectors) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Collectors/releases/download/dev-1.18.2/MiraCollectors_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Collectors/releases/download/compat-modern-1.21.11-26.2/MiraCollectors_1.21.11-26.2.jar) |
 | [Mira-Outposts](https://github.com/FiveSOCE/Mira-Outposts) | Not yet ported to 1.18.2 | — | — |
 | [Mira-RTP](https://github.com/FiveSOCE/Mira-RTP) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Combat-tag](https://github.com/FiveSOCE/Mira-Combat-tag) | Not yet ported to 1.18.2 | — | — |
@@ -63,18 +63,20 @@ Checkpoint: **27 November 2026**, FiveSOCE Mira plugin suite.
 | [Mira-Gamba](https://github.com/FiveSOCE/Mira-Gamba) | Not yet ported to 1.18.2 | — | — |
 | [Mira-Rename](https://github.com/FiveSOCE/Mira-Rename) | Not yet ported to 1.18.2 | — | — |
 | [MIra-Resourcepack](https://github.com/FiveSOCE/MIra-Resourcepack) | Non-plugin project, separate validation | — | — |
-| [Mira-Loaders](https://github.com/FiveSOCE/Mira-Loaders) | Not yet ported to 1.18.2 | — | — |
+| [Mira-Loaders](https://github.com/FiveSOCE/Mira-Loaders) | **Built** | [1.18.2](https://github.com/FiveSOCE/Mira-Loaders/releases/download/dev-1.18.2/MiraLoaders_1.18.2.jar) | [Modern](https://github.com/FiveSOCE/Mira-Loaders/releases/download/compat-modern-1.21.11-26.2/MiraLoaders_1.21.11-26.2.jar) |
 | [Mira-Coinflip](https://github.com/FiveSOCE/Mira-Coinflip) | Older 1.18.2 / 26.2 dev JARs exist; gameplay unfinished | — | — |
 | [Mira-FP](https://github.com/FiveSOCE/Mira-FP) | Older 1.18.2 / 26.2 dev JARs exist; needs naming/docs alignment | — | — |
 | [Mira-Main](https://github.com/FiveSOCE/Mira-Main) | Non-plugin project, separate validation | — | — |
 
 ## Dependency-first conversion priority
 
-1. MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments and MiraSpawners — **compiled and versioned JARs published**.
-2. MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors, MiraItems, MiraKits, MiraTab and MiraTags.
-3. Remaining economy/combat/events/management plugins.
-4. Revisit development-only MiraFP and MiraCoinflip for requested names, docs and full features.
-5. Validate MiraResourcepack asset compatibility and Mira-Main server project separately.
+1. **Built and published:** MiraCore, MiraFactions, MiraBackpacks, MiraEnchantments, MiraSpawners, MiraCrates, MiraPinata, MiraLoaders, MiraShop, MiraCollectors. CI build is not equal to live runtime certification.
+2. **Next:** MiraItems and MiraKits, followed by MiraTab and MiraTags.
+3. Complete remaining economy, combat, events, utilities, staff and world plugins.
+4. Finish and standardize MiraFP and MiraCoinflip development builds, then verify the resource pack separately.
+5. Test every supported major server version, especially the unverified Paper 1.19–1.21.10 interval, before broadening the supported-range label.
+
+MiraPinata's new JARs are independent of MiraCore. MiraCrates still has a required MiraCore dependency and its previously requested standalone refactor remains outstanding. Neither dependency state should be inferred solely from a filename.
 
 ## In-server acceptance checks before declaring compatibility
 
